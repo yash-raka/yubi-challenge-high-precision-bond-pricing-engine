@@ -2,7 +2,7 @@
 **Candidate Name:** YASH SAMPATRAJ RAKA
 **Institution & Roll Identifier:** VELLORE INSTITUTE OF TECHNOLOGY | 23BSA10036
 **GitHub Repository Link:** https://github.com/yash-raka/yubi-challenge-high-precision-bond-pricing-engine.git
-**Target Commit Hash:** [Exact 7-to-40 character SHA]
+**Target Commit Hash:** 3b2e3f0766c681965f1bc7e071aca3ff0bd4154b
 
 ## 1. Problem Definition
 Institutional fixed-income platforms require deterministic valuation of heterogeneous bond instruments under strict financial conventions. Standard IEEE-754 floating-point pipelines suffer from rounding drift across threads, architectures, and compounding chains, while naive engines omit irregular stubs, calendar rolling, and demand-side price elasticity. This project delivers a zero-dependency C++20 engine computing exact cash-flow schedules, Clean/Dirty prices, Accrued Interest, Yield-to-Maturity (YTM), risk sensitivities, and Price Elasticity of Demand at high throughput.
